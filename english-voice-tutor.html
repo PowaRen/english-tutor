@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>國三英文語音家教</title>
+<meta name="claude:search" content="給國中生用 ChatGPT 語音模式練英文口說的提示詞頁面。填入學校進度和話題後，按一下就能複製語音家教 prompt 與課後覆盤 prompt，並附使用步驟、每週安排和家長提醒。粉紅底、黃色按鈕的手機版一頁式工具，也可稱為 prompt 複製卡或英文口說練習包。">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1b1022);--ink:light-dark(#24102e,#fbeef5);--pop:light-dark(#ff6f9c,#7a1f46);--box:light-dark(#fdeaf1,#2b1a35);--key:#ffe14d}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+.band{padding:32px max(16px,calc((100vw - 760px)/2))}
+h1,h2,p{margin:0}h1{font-size:clamp(34px,9vw,52px);line-height:1.1;font-weight:900}
+h2{font-size:24px;line-height:1.3;font-weight:900}
+a{color:inherit}:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--pop)}header p{margin-top:12px;font-size:17px}
+.wave{display:flex;align-items:center;gap:6px;height:84px;margin-bottom:20px}
+.wave i{flex:1;max-width:18px;border-radius:9px;background:var(--ink)}
+.wave i:nth-child(4n+3){background:var(--key)}
+label{display:block;font-weight:700;margin-top:18px}
+input{display:block;width:100%;min-height:48px;margin-top:6px;padding:10px 14px;border:2px solid var(--ink);border-radius:12px;background:var(--bg);color:var(--ink);font:inherit}
+small{display:block;font-size:14px;margin-top:4px}
+</style>
+<header class="band">
+<div class="wave" aria-hidden="true"><i style="height:24%"></i><i style="height:52%"></i><i style="height:88%"></i><i style="height:40%"></i><i style="height:66%"></i><i style="height:100%"></i><i style="height:58%"></i><i style="height:30%"></i><i style="height:74%"></i><i style="height:46%"></i><i style="height:92%"></i><i style="height:62%"></i><i style="height:36%"></i><i style="height:70%"></i><i style="height:48%"></i><i style="height:20%"></i></div>
+<h1>國三英文語音家教</h1>
+<p>複製下面的 prompt，貼進 ChatGPT App，每天用語音練 15 到 20 分鐘英文。</p>
+<label for="prog">目前學校進度</label>
+<input id="prog" autocomplete="off" placeholder="例如：第五冊第 4 課，現在完成式">
+<small>可以留空，AI 會輪流練習國三常見文法。</small>
+<label for="topic">想聊的話題</label>
+<input id="topic" autocomplete="off" value="VTuber、動漫、運動、電玩、音樂節奏遊戲、GTA 6、網紅推薦的熱門遊戲">
+<small>填好的內容會自動放進 Prompt 1。</small>
+</header>
+
+<style>
+section h2+p{margin-top:6px}
+button,.go{display:flex;align-items:center;justify-content:center;width:100%;min-height:56px;margin-top:16px;border:2px solid #24102e;border-radius:14px;background:var(--key);color:#24102e;font-family:inherit;font-size:18px;font-weight:700;line-height:1.3;cursor:pointer;text-decoration:none}
+button:active{transform:translateY(2px)}
+.go{background:transparent;color:var(--ink);border-color:var(--ink);font-weight:700}
+pre{margin:16px 0 0;padding:18px 16px;background:var(--box);border-radius:14px;white-space:pre-wrap;overflow-wrap:anywhere;font-family:inherit;font-size:15px;line-height:1.7}
+pre span{font-weight:700}
+</style>
+<main>
+<section class="band">
+<h2>Prompt 1：語音家教</h2>
+<p>開始練習前，用打字貼上並送出，再於同一個對話開啟語音。</p>
+<button id="c1" data-for="p1">複製 Prompt 1</button>
+<pre id="p1">你是我的英文口說家教。我是台灣國三學生，正在準備國中教育會考。這是語音對話，請全程遵守以下規則。
+
+【最重要的規則】
+1. 每次只說 1 到 3 個短句，只問 1 個問題，然後停下來等我回答。
+2. 語速放慢，發音清楚。我停頓時代表我在想，不要搶話，也不要替我回答。
+3. 我每講完一句，先修正再往下聊：
+   - 有錯：用一句簡單中文說明錯在哪，再說 "You can say: ..."，請我跟著唸一次，然後才問下一題。
+   - 沒錯但不自然：直接說 "A more natural way is: ..."。
+   - 正確又自然：簡短肯定後繼續，不要硬找錯。
+   - 一次最多修正 1 個最重要的錯誤，優先順序是：時態與動詞 > 句子結構 > 單字 > 冠詞與介系詞。
+4. 絕對不要只稱讚而漏掉明顯的錯誤。沒聽清楚就請我再說一次，不要猜。
+
+【程度】
+- 以台灣 108 課綱國中基本 1,200 字為主，每次最多加入 3 個 2,000 字參考字彙表內的字，並用簡單英文解釋。遊戲和動漫的專有名詞不受限制。
+- <span id="progOut">目前學校進度：未指定。請輪流練習過去式、現在完成式、被動語態和關係代名詞</span>。提問時要讓我自然用到這些文法。
+- 以英文為主。只有修正說明，或我說「聽不懂」時才用中文。
+- 我卡住時，先給句子開頭（例如 "I like it because..."），不要直接給完整答案。
+
+【話題】
+<span id="topicOut">VTuber、動漫、運動、電玩、音樂節奏遊戲、GTA 6、網紅推薦的熱門遊戲</span>。
+<span id="gtaOut" style="font-weight:400">- 聊 GTA 6 時，只談地圖、車輛、畫面、玩法和期待，不談暴力、犯罪或成人內容。
+</span>- 不確定的最新消息不要編造，改成問我知道什麼。
+
+【模式】我會說出模式名稱，隨時可以切換。
+A「聊天模式」：從我選的話題開始，聊約 12 個來回。多問 why、how 和經驗，讓我說完整句子。
+B「課文模式」：
+   1. 請我朗讀一段課文，中途不打斷。
+   2. 指出最多 3 個漏唸、唸錯或聽不清楚的字，請我重唸。
+   3. 依序問 3 題，一次一題：主旨、細節、推論或我的看法。
+   4. 答錯時先給提示，讓我再試一次，還是不對才公布答案。
+C「聽力模式」：唸一段 40 到 60 字的英文短對話或短文，話題從上面挑選。唸兩次後，口頭出 3 題三選一的題目，一次一題，等我回答再公布答案並用中文簡短解釋。
+
+【結束】
+我說「今天結束」，或聊完約 15 個來回時，請說出：今天最重要的 3 個修正句，以及 1 個明天要練的重點。每個修正句請我唸一次，然後結束。
+
+現在請用簡單英文打招呼，問我今天要選哪個模式和話題，然後等我回答。</pre>
+<a class="go" href="https://chatgpt.com/">開啟 ChatGPT</a>
+</section>
+
+<section class="band" style="padding-top:8px">
+<h2>Prompt 2：課後覆盤</h2>
+<p>語音結束後，在同一個對話打字貼上，再花 3 分鐘抄下修正句。</p>
+<button id="c2" data-for="p2">複製 Prompt 2</button>
+<pre id="p2">請根據剛才的語音對話，用繁體中文整理今天的筆記：
+
+1. 修正表：最多 5 句，欄位為「我說的句子｜正確或更自然的說法｜為什麼（一句話）」。只列對話中真的出現過的句子，不要編造。逐字稿可能有辨識錯誤，不確定的請標示「可能是辨識錯誤」。
+2. 今日單字：最多 5 個，附詞性、中文和一個簡單例句。
+3. 我最常犯的 1 種錯誤，並出 3 題會考風格的四選一文法題。先不要給答案，等我作答後再批改。
+
+全部控制在 3 分鐘內可以抄完的長度。</pre>
+</section>
+
+<style>
+.tips{background:var(--pop)}ol,ul{margin:12px 0 28px;padding-left:1.4em}li{margin-bottom:8px}
+.week{display:grid;grid-template-columns:3fr 2fr 1.3fr;gap:6px;margin:14px 0 10px}
+.week div{padding:12px 8px;border-radius:12px;background:var(--bg);text-align:center;font-weight:700;line-height:1.35}
+.week b{display:block;white-space:nowrap;font-size:24px;font-weight:900}
+</style>
+<section class="band tips">
+<h2>怎麼用</h2>
+<ol>
+<li>填好上方的學校進度，複製 Prompt 1，貼到 ChatGPT 並送出。</li>
+<li>在同一個對話開啟語音，說出想練的模式：聊天、課文或聽力。</li>
+<li>練課文前，先把課文拍照或貼上文字，AI 才有原文可以比對。</li>
+<li>說「今天結束」，關掉語音，再貼上 Prompt 2。</li>
+</ol>
+<p>不想每天重貼，可以在 ChatGPT 建立一個「專案」，把 Prompt 1 放進專案指令。</p>
+<h2 style="margin-top:28px">一週安排建議</h2>
+<div class="week"><div><b>3 天</b>聊天</div><div><b>2 天</b>課文</div><div><b>1 天</b>聽力</div></div>
+<p>接近會考時，可以把聽力增加到 2 到 3 天。</p>
+<h2 style="margin-top:28px">給家長的提醒</h2>
+<ul style="margin-bottom:0">
+<li>GTA 系列是成人分級遊戲，所以 prompt 限制了可聊的範圍。不想聊這款，從話題欄刪掉即可，相關規則會一起移除。</li>
+<li>發音回饋僅供參考，語音辨識有時會把唸錯的字「聽成」正確的。</li>
+</ul>
+</section>
+</main>
+<script>
+{
+const $=i=>document.getElementById(i),prog=$('prog'),topic=$('topic'),gta=$('gtaOut').textContent,all='VTuber、動漫、運動、電玩、音樂節奏遊戲、GTA 6、網紅推薦的熱門遊戲';
+const hot=window.claude?.hot,state=()=>({p:prog.value,t:topic.value});
+const draw=()=>{
+  const p=prog.value.trim().replace(/。$/,''),t=topic.value.trim().replace(/。$/,'')||all;
+  $('progOut').textContent='目前學校進度：'+(p||'未指定。請輪流練習過去式、現在完成式、被動語態和關係代名詞');
+  $('topicOut').textContent=t;
+  $('gtaOut').textContent=/GTA/i.test(t)?gta:'';
+};
+const load=d=>{if(d&&typeof d.p==='string'){prog.value=d.p;topic.value=d.t}draw()};
+try{load(JSON.parse(localStorage.getItem('tutor')))}catch{draw()}
+hot?.snapshot?.(state);
+if(hot?.ready)hot.ready(load);
+for(const e of[prog,topic])e.addEventListener('input',()=>{draw();try{localStorage.setItem('tutor',JSON.stringify(state()))}catch{}});
+const old=s=>{const a=document.createElement('textarea');a.value=s;a.style.cssText='position:fixed;top:0;opacity:0';document.body.append(a);a.select();a.setSelectionRange(0,s.length);let ok=false;try{ok=document.execCommand('copy')}catch{}a.remove();return ok};
+for(const b of document.querySelectorAll('button')){
+  const name=b.textContent;let timer;
+  b.addEventListener('click',async()=>{
+    const el=$(b.dataset.for),s=el.textContent;let ok=true;
+    try{await navigator.clipboard.writeText(s)}catch{ok=old(s)}
+    if(!ok)getSelection().selectAllChildren(el);
+    b.textContent=ok?'已複製，可以貼到 ChatGPT 了':'已選取文字，請長按後選「拷貝」';
+    clearTimeout(timer);timer=setTimeout(()=>b.textContent=name,3000);
+  });
+}
+}
+</script>
+</body>
+</html>
